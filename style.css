@@ -909,3 +909,6 @@ footer address,
 .welding-cart-specs dt { color: var(--accent-light); font-size: .9rem; margin-bottom: .4rem; }
 .welding-cart-specs dd { margin: 0; line-height: 1.6; }
 @media (max-width: 780px) { .welding-cart-specs { grid-template-columns: 1fr; } }
+
+/* Bistro table photography uses uncropped 3:4 portraits. */
+.bistro-table-photos img { aspect-ratio: 3 / 4; }
